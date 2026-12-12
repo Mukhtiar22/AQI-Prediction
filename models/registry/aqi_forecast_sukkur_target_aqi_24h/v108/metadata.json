@@ -1,0 +1,67 @@
+{
+  "name": "aqi_forecast_sukkur_target_aqi_24h",
+  "version": 108,
+  "trained_at_utc": "2026-12-12T16:42:35.661490+00:00",
+  "metrics": {
+    "rmse": 24.617046022988596,
+    "mae": 19.93829425342466,
+    "r2": 0.5503162910558137
+  },
+  "feature_names": [
+    "pm2_5",
+    "pm10",
+    "ozone",
+    "no2",
+    "so2",
+    "co",
+    "us_aqi",
+    "temperature",
+    "humidity",
+    "wind_speed",
+    "pressure",
+    "precipitation",
+    "hour",
+    "day",
+    "month",
+    "day_of_week",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "aqi_lag_1h",
+    "aqi_lag_6h",
+    "aqi_lag_24h",
+    "aqi_lag_48h",
+    "aqi_lag_72h",
+    "aqi_roll_mean_6h",
+    "aqi_roll_std_6h",
+    "aqi_roll_mean_24h",
+    "aqi_roll_std_24h",
+    "aqi_change_rate_1h",
+    "aqi_change_rate_24h"
+  ],
+  "target_name": "target_aqi_24h",
+  "extra": {
+    "algorithm": "ridge",
+    "all_candidates": {
+      "ridge": {
+        "rmse": 24.617046022988596,
+        "mae": 19.93829425342466,
+        "r2": 0.5503162910558137
+      },
+      "random_forest": {
+        "rmse": 33.462506618732846,
+        "mae": 28.1737314015792,
+        "r2": 0.16909337956244697
+      },
+      "gradient_boosting": {
+        "rmse": 35.09668779374425,
+        "mae": 29.24518314635633,
+        "r2": 0.08595507028497218
+      }
+    },
+    "n_train": 3836,
+    "n_test": 959
+  }
+}
