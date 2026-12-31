@@ -1,0 +1,67 @@
+{
+  "name": "aqi_forecast_karachi_target_aqi_24h",
+  "version": 128,
+  "trained_at_utc": "2026-12-31T09:05:21.677050+00:00",
+  "metrics": {
+    "rmse": 19.019719356167695,
+    "mae": 14.636068381464712,
+    "r2": 0.4551920029703266
+  },
+  "feature_names": [
+    "pm2_5",
+    "pm10",
+    "ozone",
+    "no2",
+    "so2",
+    "co",
+    "us_aqi",
+    "temperature",
+    "humidity",
+    "wind_speed",
+    "pressure",
+    "precipitation",
+    "hour",
+    "day",
+    "month",
+    "day_of_week",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "aqi_lag_1h",
+    "aqi_lag_6h",
+    "aqi_lag_24h",
+    "aqi_lag_48h",
+    "aqi_lag_72h",
+    "aqi_roll_mean_6h",
+    "aqi_roll_std_6h",
+    "aqi_roll_mean_24h",
+    "aqi_roll_std_24h",
+    "aqi_change_rate_1h",
+    "aqi_change_rate_24h"
+  ],
+  "target_name": "target_aqi_24h",
+  "extra": {
+    "algorithm": "ridge",
+    "all_candidates": {
+      "ridge": {
+        "rmse": 19.019719356167695,
+        "mae": 14.636068381464712,
+        "r2": 0.4551920029703266
+      },
+      "random_forest": {
+        "rmse": 21.456111091595762,
+        "mae": 16.616917550397318,
+        "r2": 0.30667432500571545
+      },
+      "gradient_boosting": {
+        "rmse": 21.26199253731127,
+        "mae": 16.84895809685437,
+        "r2": 0.3191629400258301
+      }
+    },
+    "n_train": 4200,
+    "n_test": 1051
+  }
+}
